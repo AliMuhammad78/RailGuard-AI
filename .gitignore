@@ -1,0 +1,23 @@
+cat >> .gitignore <<'EOF'
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+.vscode/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Videos and generated outputs
+data/videos/
+outputs/
+*.mp4
+*.avi
+*.mkv
+
+# Logs
+*.log
+EOF
