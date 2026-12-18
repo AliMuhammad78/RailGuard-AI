@@ -12,9 +12,35 @@ A computer vision prototype for detecting, tracking and monitoring railway cross
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?logo=opencv&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.2.0-blue)
 
-[Overview](#overview) • [Features](#key-features) • [Architecture](#system-architecture) • [Installation](#installation) • [Demo](#demo-and-results)
+[Demo](#demo-and-results) • [Overview](#overview) • [Features](#key-features) • [Architecture](#system-architecture) • [Installation](#installation)
 
 </div>
+
+## Demo and Results
+
+The v1.2 demonstration analyzes a short railway crossing clip containing a pedestrian, a dog and a passing train.
+
+ 
+
+https://github.com/user-attachments/assets/294df6ed-a9fe-4c57-8e22-93599793e42c
+
+
+
+| Demo configuration | Value |
+| --- | --- |
+| Detector | YOLO26s (pretrained) |
+| Tracker | BoT-SORT |
+| Input resolution | 854 × 480 |
+| Input frame rate | 25 FPS |
+| Processed frames | 413 |
+| Clip duration | 16.52 seconds |
+| Annotated output resolution | 1280 × 720 |
+| GPU | NVIDIA GeForce RTX 5050 Laptop GPU (8 GB) |
+| Fine-tuning | None |
+
+The v1.2 output demonstrates zone occupancy, an approach-related warning, an observed pedestrian exit and retained uncertainty for unresolved tracks. The final dashboard displayed approximately 20.7 processing FPS for this run; this is not a standardized speed benchmark.
+
+**Source footage:** [Original railway crossing video on YouTube](https://youtu.be/1KT02mXSmgI), credited to the original footage creator (Anna and Nics Cam, as watermarked in the clip). Source footage is not distributed in this repository.
 
 ## Overview
 
@@ -198,28 +224,6 @@ Use the video-selection and processing options shown by the CLI to run analysis 
 | `outputs/videos/visualized/` | Annotated monitoring videos |
 | `outputs/reports/` | Event and analysis reports |
 | `outputs/screenshots/` | Saved visual snapshots |
-
-## Demo and Results
-
-The v1.2 demonstration analyzes a short railway crossing clip containing a pedestrian, a dog and a passing train.
-
-<!-- After publishing the demo, add its public LinkedIn or GitHub video link here. -->
-
-| Demo configuration | Value |
-| --- | --- |
-| Detector | YOLO26s (pretrained) |
-| Tracker | BoT-SORT |
-| Input resolution | 854 × 480 |
-| Input frame rate | 25 FPS |
-| Processed frames | 413 |
-| Clip duration | 16.52 seconds |
-| Annotated output resolution | 1280 × 720 |
-| GPU | NVIDIA GeForce RTX 5050 Laptop GPU (8 GB) |
-| Fine-tuning | None |
-
-The v1.2 output demonstrates zone occupancy, an approach-related warning, an observed pedestrian exit and retained uncertainty for unresolved tracks. The final dashboard displayed approximately 20.7 processing FPS for this run; this is not a standardized speed benchmark.
-
-**Source footage:** [Original railway crossing video on YouTube](https://youtu.be/1KT02mXSmgI), credited to the original footage creator (Anna and Nics Cam, as watermarked in the clip). Source footage is not distributed in this repository.
 
 ## Current Limitations
 
